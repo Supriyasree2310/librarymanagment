@@ -13,6 +13,10 @@ Through a structured set of **20 real-world adhoc queries**, this project demons
 
 ---
 
+## 📦 Project Schema
+
+![Project Schema](https://github.com/mjshubham21/SQL_Library_Management_Project/blob/main/Schema.png)
+
 ## 🔗 [Project Link](https://github.com/mjshubham21/SQL_Library_Management_Project/blob/main/PROJECT_CODE.sql)
 
 ---
